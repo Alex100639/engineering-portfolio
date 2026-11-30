@@ -26,7 +26,7 @@ streamlit run app.py
 
 Click **✨ Demo** in the sidebar to load an example quote.
 
-The PDF needs a font with Chinese, Japanese and Korean characters for those languages. On Streamlit Cloud this is installed from `packages.txt` (`fonts-wqy-zenhei`). Locally, the app looks for a `.ttf`/`.ttc` in `fonts/`, then for common system fonts.
+The PDF needs a font with Chinese, Japanese and Korean characters for those languages. On Streamlit Cloud this is installed from the repository-level `packages.txt` (`fonts-wqy-zenhei`). Locally, the app looks for a `.ttf`/`.ttc` in `fonts/`, then for common system fonts.
 
 ## Files
 
