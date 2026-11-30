@@ -193,9 +193,13 @@ def on_example() -> None:
 
 
 # -------------------------------------------------------------------- sidebar
+# Interface language sits at the top of the page so it is visible even when the
+# sidebar is collapsed (narrow windows, phones).
+head, lang_col = st.columns([4, 1], vertical_alignment="bottom")
+lang_col.selectbox("🌐 " + t("ui_lang", L), LANG_CODES, format_func=LANG_NAMES.get,
+                   key="f_ui_lang", on_change=on_ui_lang)
+
 with st.sidebar:
-    st.selectbox("🌐 " + t("ui_lang", L), LANG_CODES, format_func=LANG_NAMES.get,
-                 key="f_ui_lang", on_change=on_ui_lang)
     st.selectbox("📄 " + t("doc_lang", L), LANG_CODES, format_func=LANG_NAMES.get,
                  key="f_doc_lang", help=t("doc_lang_help", L))
     st.selectbox("💱 " + t("currency", L), list(CURRENCIES),
@@ -241,8 +245,8 @@ SYM, DEC = CURRENCIES[CUR]
 DATE_FMT = {"de": "DD.MM.YYYY", "zh": "YYYY/MM/DD", "ja": "YYYY/MM/DD", "ko": "YYYY/MM/DD"}.get(L, "DD/MM/YYYY")
 
 # ----------------------------------------------------------------------- main
-st.title("🧾 " + t("title", L))
-st.caption(t("tagline", L))
+head.title("🧾 " + t("title", L))
+head.caption(t("tagline", L) + "  \n⚙️ " + t("sidebar_hint", L))
 
 if ss.msg:
     kind, key, *n = ss.msg
