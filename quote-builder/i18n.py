@@ -41,8 +41,10 @@ _TEXT = {
     "settings": ("Settings", "设置", "Einstellungen", "設定", "Paramètres", "Ajustes", "설정"),
     "ui_lang": ("Interface language", "界面语言", "Sprache der Oberfläche", "表示言語",
                 "Langue de l'interface", "Idioma de la interfaz", "화면 언어"),
-    "doc_lang": ("Quote language", "报价单语言", "Sprache des Angebots", "見積書の言語",
-                 "Langue du devis", "Idioma del presupuesto", "견적서 언어"),
+    "doc_lang": ("Quote file language (PDF / Excel)", "报价单文件语言（PDF / Excel）",
+                 "Sprache der Angebotsdatei (PDF / Excel)", "見積書ファイルの言語（PDF / Excel）",
+                 "Langue du fichier devis (PDF / Excel)", "Idioma del archivo (PDF / Excel)",
+                 "견적서 파일 언어 (PDF / Excel)"),
     "doc_lang_help": (
         "The PDF and Excel are written in this language. It can differ from the interface.",
         "PDF 和 Excel 用这个语言生成，可以和界面语言不同。",
