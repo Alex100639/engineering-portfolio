@@ -1,0 +1,151 @@
+date,client,product_name,quantity,price
+2026-09-09,Pinnacle Automation,Bearing 6204,62.0,£4.56
+2026-03-20,Pinnacle Automation,Hydraulic Seal Kit,377.0,£18.87
+2026-02-02,Kestrel Robotics,Hydraulic Seal Kit,256.0,£18.26
+2026-03-31,Pinnacle Automation,  stepper motor nema17 ,,£19.87
+2026-05-05,Harbour Marine,Hydraulic Seal Kit,175.0,£16.89
+2026-09-02,Harbour Marine,Hex Bolt M8x40,258.0,£0.33
+2026-05-16,Vale Engineering,Bearing 6204,,£4.66
+2026-01-28,Kestrel Robotics,TIMING BELT HTD-5M,147.0,£11.84
+2026-04-11,Northbridge Tools,Stepper Motor NEMA17,158.0,£19.53
+2026-06-30,Pinnacle Automation,  hydraulic seal kit ,280.0,£16.82
+2026-09-01,Acme Fabrication,Bearing 6204,254.0,£4.92
+2026-08-07,Vale Engineering,  bearing 6204 ,39.0,£4.79
+2026-10-25,Acme Fabrication,TIMING BELT HTD-5M,,£12.24
+2026-02-26,Harbour Marine,Hex Bolt M8x40,190.0,£0.35
+2026-09-22,Acme Fabrication,HYDRAULIC SEAL KIT,339.0,£18.22
+2026-01-17,Acme Fabrication,STEPPER MOTOR NEMA17,237.0,£21.67
+2026-06-17,Pinnacle Automation,Hex Bolt M8x40,215.0,£0.38
+2026-03-24,Northbridge Tools,Timing Belt HTD-5M,252.0,£12.52
+2026-03-02,Acme Fabrication,BEARING 6204,156.0,£4.94
+2026-07-17,Acme Fabrication,  bearing 6204 ,278.0,£4.53
+2026-04-02,Northbridge Tools,Bearing 6204,124.0,£5.22
+2026-06-18,Pinnacle Automation,Hex Bolt M8x40,357.0,£0.36
+2026-03-20,Acme Fabrication,Hydraulic Seal Kit,283.0,£17.24
+2026-02-15,Northbridge Tools,BEARING 6204,100.0,£4.57
+2026-08-13,Kestrel Robotics,TIMING BELT HTD-5M,,£12.02
+2026-05-10,Northbridge Tools,  stepper motor nema17 ,65.0,£19.65
+2026-07-23,Pinnacle Automation,HYDRAULIC SEAL KIT,368.0,£17.79
+2026-07-20,Harbour Marine,Bearing 6204,159.0,£5.11
+2026-10-11,Kestrel Robotics,STEPPER MOTOR NEMA17,150.0,£20.82
+2026-05-07,Northbridge Tools,Bearing 6204,229.0,£4.59
+2026-03-07,Northbridge Tools,Hydraulic Seal Kit,13.0,£18.20
+2026-07-09,Harbour Marine,Stepper Motor NEMA17,384.0,£20.02
+2026-10-08,Pinnacle Automation,HEX BOLT M8X40,339.0,£0.37
+2026-10-18,Pinnacle Automation,Hydraulic Seal Kit,285.0,£16.87
+2026-09-18,Harbour Marine,Hex Bolt M8x40,44.0,£0.34
+2026-07-24,Pinnacle Automation,Hex Bolt M8x40,296.0,£0.34
+2026-04-25,Pinnacle Automation,HEX BOLT M8X40,154.0,£0.33
+2026-04-28,Northbridge Tools,BEARING 6204,389.0,£5.03
+2026-01-12,Harbour Marine,Timing Belt HTD-5M,311.0,£12.08
+2026-02-26,Pinnacle Automation,Hex Bolt M8x40,110.0,£0.34
+2026-04-10,Pinnacle Automation,  stepper motor nema17 ,84.0,£19.14
+2026-04-14,Kestrel Robotics,Hex Bolt M8x40,107.0,£0.37
+2026-06-23,Vale Engineering,Timing Belt HTD-5M,235.0,£12.55
+2026-06-03,Harbour Marine,Hydraulic Seal Kit,171.0,£19.08
+2026-07-27,Kestrel Robotics,  timing belt htd-5m ,183.0,£12.17
+2026-09-25,Northbridge Tools,Bearing 6204,121.0,£4.34
+2026-09-21,Vale Engineering,STEPPER MOTOR NEMA17,349.0,£20.25
+2026-08-21,Pinnacle Automation,Bearing 6204,262.0,£5.07
+2026-10-20,Harbour Marine,Stepper Motor NEMA17,31.0,£22.42
+2026-04-06,Northbridge Tools,HEX BOLT M8X40,380.0,£0.34
+2026-09-30,Kestrel Robotics,TIMING BELT HTD-5M,5.0,£13.80
+2026-10-05,Vale Engineering,Hydraulic Seal Kit,65.0,£16.84
+2026-03-09,Vale Engineering,Timing Belt HTD-5M,73.0,£12.96
+2026-05-22,Harbour Marine,Hex Bolt M8x40,209.0,£0.33
+2026-06-20,Pinnacle Automation,Hex Bolt M8x40,330.0,£0.35
+2026-07-28,Vale Engineering,Timing Belt HTD-5M,272.0,£12.18
+2026-07-30,Kestrel Robotics,Bearing 6204,38.0,£5.18
+2026-02-02,Acme Fabrication,Hex Bolt M8x40,199.0,£0.34
+2026-05-24,Harbour Marine,TIMING BELT HTD-5M,226.0,£14.05
+2026-02-01,Harbour Marine,STEPPER MOTOR NEMA17,365.0,£19.36
+2026-10-15,Northbridge Tools,Hydraulic Seal Kit,93.0,£18.24
+2026-03-02,Pinnacle Automation,Stepper Motor NEMA17,296.0,£20.76
+2026-05-15,Northbridge Tools,  hex bolt m8x40 ,177.0,£0.36
+2026-09-23,Harbour Marine,Bearing 6204,353.0,£4.65
+2026-06-06,Northbridge Tools,Timing Belt HTD-5M,324.0,£12.88
+2026-07-23,Northbridge Tools,Hex Bolt M8x40,49.0,£0.32
+2026-05-30,Harbour Marine,Stepper Motor NEMA17,111.0,£20.21
+2026-09-12,Acme Fabrication,Hydraulic Seal Kit,82.0,£19.33
+2026-06-28,Harbour Marine,Stepper Motor NEMA17,74.0,£19.34
+2026-07-13,Northbridge Tools,Timing Belt HTD-5M,30.0,£12.80
+2026-05-17,Acme Fabrication,Timing Belt HTD-5M,337.0,£12.22
+2026-05-02,Vale Engineering,Bearing 6204,332.0,£4.48
+2026-06-28,Pinnacle Automation,Stepper Motor NEMA17,176.0,£19.41
+2026-06-04,Acme Fabrication,  bearing 6204 ,385.0,£5.10
+2026-08-24,Kestrel Robotics,  bearing 6204 ,303.0,£4.98
+2026-06-28,Acme Fabrication,Hydraulic Seal Kit,10.0,£18.05
+2026-05-22,Pinnacle Automation,Bearing 6204,272.0,£4.70
+2026-09-16,Harbour Marine,TIMING BELT HTD-5M,316.0,£13.49
+2026-03-05,Kestrel Robotics,STEPPER MOTOR NEMA17,276.0,£21.44
+2026-05-12,Pinnacle Automation,Stepper Motor NEMA17,292.0,£22.75
+2026-05-26,Harbour Marine,STEPPER MOTOR NEMA17,219.0,£22.76
+2026-09-25,Kestrel Robotics,Stepper Motor NEMA17,363.0,£20.93
+2026-05-13,Acme Fabrication,  hex bolt m8x40 ,385.0,£0.36
+2026-07-04,Harbour Marine,TIMING BELT HTD-5M,111.0,£13.02
+2026-01-23,Harbour Marine,Hex Bolt M8x40,112.0,£0.34
+2026-09-06,Northbridge Tools,BEARING 6204,287.0,£4.76
+2026-05-14,Harbour Marine,  timing belt htd-5m ,96.0,£13.47
+2026-05-30,Northbridge Tools,STEPPER MOTOR NEMA17,98.0,£21.22
+2026-01-30,Northbridge Tools,STEPPER MOTOR NEMA17,242.0,£21.56
+2026-07-27,Kestrel Robotics,TIMING BELT HTD-5M,35.0,£12.87
+2026-07-09,Kestrel Robotics,STEPPER MOTOR NEMA17,66.0,£22.90
+2026-04-12,Northbridge Tools,BEARING 6204,299.0,£5.07
+2026-08-19,Pinnacle Automation,BEARING 6204,259.0,£4.45
+2026-06-06,Kestrel Robotics,Hex Bolt M8x40,21.0,£0.37
+2026-01-18,Kestrel Robotics,Bearing 6204,291.0,£5.20
+2026-03-06,Acme Fabrication,Timing Belt HTD-5M,281.0,£13.72
+2026-03-19,Harbour Marine,  bearing 6204 ,218.0,£4.65
+2026-01-31,Pinnacle Automation,Hex Bolt M8x40,116.0,£0.34
+2026-05-31,Acme Fabrication,Hydraulic Seal Kit,81.0,£17.55
+2026-01-12,Harbour Marine,Hydraulic Seal Kit,197.0,£16.86
+2026-06-06,Kestrel Robotics,HYDRAULIC SEAL KIT,74.0,£18.40
+2026-07-30,Acme Fabrication,STEPPER MOTOR NEMA17,357.0,£22.47
+2026-06-23,Northbridge Tools,  stepper motor nema17 ,358.0,£22.13
+2026-05-17,Northbridge Tools,  stepper motor nema17 ,101.0,£21.68
+2026-03-22,Pinnacle Automation,Timing Belt HTD-5M,397.0,£13.80
+2026-09-27,Vale Engineering,Hydraulic Seal Kit,189.0,£19.09
+2026-04-07,Harbour Marine,HYDRAULIC SEAL KIT,202.0,£17.48
+2026-09-08,Kestrel Robotics,Timing Belt HTD-5M,145.0,£13.68
+2026-05-14,Pinnacle Automation,Hydraulic Seal Kit,368.0,£18.01
+2026-04-26,Northbridge Tools,HYDRAULIC SEAL KIT,80.0,£19.94
+2026-07-28,Harbour Marine,Stepper Motor NEMA17,97.0,£20.27
+2026-10-20,Acme Fabrication,STEPPER MOTOR NEMA17,192.0,£19.29
+2026-08-24,Pinnacle Automation,Hex Bolt M8x40,192.0,£0.37
+2026-06-27,Vale Engineering,TIMING BELT HTD-5M,,£11.89
+2026-02-02,Kestrel Robotics,Bearing 6204,373.0,£5.16
+2026-08-18,Harbour Marine,Stepper Motor NEMA17,320.0,£20.63
+2026-08-24,Vale Engineering,Stepper Motor NEMA17,267.0,£22.18
+2026-05-03,Pinnacle Automation,Bearing 6204,247.0,£4.37
+2026-04-19,Harbour Marine,Hex Bolt M8x40,369.0,£0.35
+2026-02-28,Northbridge Tools,Stepper Motor NEMA17,116.0,£21.74
+2026-10-22,Kestrel Robotics,Timing Belt HTD-5M,97.0,£11.94
+2026-02-21,Vale Engineering,HYDRAULIC SEAL KIT,389.0,£18.90
+2026-05-29,Vale Engineering,Bearing 6204,28.0,£4.46
+2026-02-24,Vale Engineering,Timing Belt HTD-5M,141.0,£12.39
+2026-08-24,Pinnacle Automation,Timing Belt HTD-5M,33.0,£12.55
+2026-07-01,Vale Engineering,Bearing 6204,270.0,£4.91
+2026-02-17,Pinnacle Automation,Hydraulic Seal Kit,360.0,£17.13
+2026-02-03,Vale Engineering,Hydraulic Seal Kit,294.0,£17.33
+2026-01-29,Kestrel Robotics,  hydraulic seal kit ,338.0,£19.54
+2026-01-06,Kestrel Robotics,HEX BOLT M8X40,,£0.37
+2026-09-14,Vale Engineering,Hydraulic Seal Kit,43.0,£18.33
+2026-09-07,Acme Fabrication,Bearing 6204,9.0,£4.59
+2026-04-24,Harbour Marine,  hydraulic seal kit ,16.0,£19.21
+2026-01-30,Harbour Marine,Bearing 6204,357.0,£4.77
+2026-03-25,Kestrel Robotics,Bearing 6204,96.0,£4.62
+2026-05-16,Acme Fabrication,  stepper motor nema17 ,382.0,£22.57
+2026-06-11,Vale Engineering,Stepper Motor NEMA17,60.0,£19.75
+2026-05-27,Acme Fabrication,Timing Belt HTD-5M,72.0,£13.69
+2026-07-05,Acme Fabrication,  hydraulic seal kit ,112.0,£18.94
+2026-07-06,Kestrel Robotics,Hex Bolt M8x40,65.0,£0.36
+2026-07-07,Pinnacle Automation,Hydraulic Seal Kit,223.0,£19.17
+2026-06-01,Acme Fabrication,Hex Bolt M8x40,175.0,£0.37
+2026-05-14,Acme Fabrication,  bearing 6204 ,118.0,£5.17
+2026-10-09,Kestrel Robotics,Hydraulic Seal Kit,241.0,£20.06
+2026-09-04,Kestrel Robotics,Hydraulic Seal Kit,325.0,£17.60
+2026-08-14,Pinnacle Automation,Stepper Motor NEMA17,395.0,£19.59
+2026-01-17,Northbridge Tools,Hydraulic Seal Kit,347.0,£19.97
+2026-06-22,Northbridge Tools,Bearing 6204,385.0,£4.52
+2026-09-22,Kestrel Robotics,Bearing 6204,332.0,£4.53
+2026-07-05,Vale Engineering,  stepper motor nema17 ,395.0,£22.28

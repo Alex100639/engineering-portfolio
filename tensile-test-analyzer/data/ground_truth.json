@@ -1,0 +1,50 @@
+{
+  "ST-01": {
+    "material": "S275 steel",
+    "E_GPa": 204.067924890398,
+    "UTS_MPa": 535.8387321256031,
+    "uniform_elongation_pct": 18.357670290951546,
+    "elongation_at_break_pct": 25.73390206608635,
+    "Rp02_MPa": 328.05736809928067
+  },
+  "ST-02": {
+    "material": "S275 steel",
+    "E_GPa": 205.04261276484178,
+    "UTS_MPa": 533.9512252790382,
+    "uniform_elongation_pct": 18.51880347021196,
+    "elongation_at_break_pct": 26.71128670541506,
+    "Rp02_MPa": 322.8991162951087
+  },
+  "ST-03": {
+    "material": "S275 steel",
+    "E_GPa": 201.1430115908905,
+    "UTS_MPa": 534.9365231007689,
+    "uniform_elongation_pct": 18.56501574703435,
+    "elongation_at_break_pct": 27.018727146353488,
+    "Rp02_MPa": 323.1658850397941
+  },
+  "AL-01": {
+    "material": "Al 6061-T6",
+    "E_GPa": 69.56763085760441,
+    "UTS_MPa": 308.167879863876,
+    "uniform_elongation_pct": 8.265308797783476,
+    "elongation_at_break_pct": 10.788535591277014,
+    "Rp02_MPa": 280.48499032131616
+  },
+  "AL-02": {
+    "material": "Al 6061-T6",
+    "E_GPa": 68.30681762522322,
+    "UTS_MPa": 308.400343205276,
+    "uniform_elongation_pct": 8.273356334665564,
+    "elongation_at_break_pct": 10.944691491570847,
+    "Rp02_MPa": 281.2134548244757
+  },
+  "AL-03": {
+    "material": "Al 6061-T6",
+    "E_GPa": 68.9507469437193,
+    "UTS_MPa": 305.9282367426651,
+    "uniform_elongation_pct": 8.3534725992213,
+    "elongation_at_break_pct": 12.070483872479983,
+    "Rp02_MPa": 279.39276383125656
+  }
+}
