@@ -410,6 +410,12 @@ def _excel_money_format(currency: str, lang: str) -> str:
     return f'{num} "{sym}"' if lang in _SYMBOL_AFTER else f'"{sym}"{num}'
 
 
+def _excel_pct_format(pct: float) -> str:
+    """20 -> '0%', 7.5 -> '0.0%', 8.25 -> '0.00%': never round the shown rate."""
+    frac = f"{round(pct, 4):.4f}".rstrip("0").split(".")[1]
+    return "0." + "0" * len(frac) + "%" if frac else "0%"
+
+
 def build_xlsx(q: dict) -> bytes:
     """Excel version with live formulas for line amounts, so the client can tweak it."""
     from openpyxl import Workbook
@@ -472,8 +478,8 @@ def build_xlsx(q: dict) -> bytes:
             ws.cell(row=rr, column=j, value=v)
         ws.cell(row=rr, column=6).number_format = money
         ws.cell(row=rr, column=9).number_format = money
-        ws.cell(row=rr, column=7).number_format = "0%"
-        ws.cell(row=rr, column=8).number_format = "0%"
+        ws.cell(row=rr, column=7).number_format = _excel_pct_format(r.disc)
+        ws.cell(row=rr, column=8).number_format = _excel_pct_format(r.tax)
         ws.cell(row=rr, column=3).alignment = Alignment(wrap_text=True, vertical="top")
     last = hdr + len(lines)
     thin = Side(style="thin", color=navy)
